@@ -22,7 +22,7 @@ A clustering implementation based on Symmetric Non-negative Matrix Factorization
 
 *n = number of points, d = dimension, k = number of clusters (k < n).*
 
-## 📁 Project Structure
+## 🧩 Project Structure
 
 | File | Purpose |
 | :--- | :--- |
